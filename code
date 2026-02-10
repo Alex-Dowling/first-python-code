@@ -1,0 +1,13 @@
+print("Welcome to the program")
+x = int(input("Number 1 = "))
+y = int(input("Number 2 = "))
+print("Select the operation you would like to use")
+z = str(input("Use First letter of operation (lowercase only) "))
+if (z == 's'):
+    print(x - y)
+elif (z == 'a'):
+    print(x + y)
+elif (z == 'm'):
+    print(x * y)
+elif (z == 'd'):
+    print(x / y)
